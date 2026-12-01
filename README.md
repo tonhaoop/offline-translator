@@ -157,6 +157,30 @@ Dê **dois cliques** no atalho **"Tradutor Offline"** na Área de Trabalho:
 - Ao fechar a janela, o servidor iniciado pelo lançador é encerrado automaticamente sem deixar processos órfãos.
 - Caso o `pywebview` não esteja disponível por algum motivo, o lançador abre no navegador padrão como alternativa.
 
+### No Ubuntu / Linux (atalho `.desktop` opcional)
+
+Se quiser abrir com dois cliques na Área de Trabalho do Ubuntu após clonar e instalar o `.venv`:
+
+1. Crie o arquivo `~/Desktop/tradutor-offline.desktop` (substituindo `/caminho/para/offline-translator` pelo caminho real da pasta):
+
+```ini
+[Desktop Entry]
+Name=Tradutor Offline
+Comment=Tradutor 100% offline (ZIM, PDF, TXT e Markdown)
+Exec=/caminho/para/offline-translator/.venv/bin/python /caminho/para/offline-translator/launcher.pyw
+Path=/caminho/para/offline-translator
+Terminal=false
+Type=Application
+```
+
+2. Dê permissão de execução:
+
+```bash
+chmod +x ~/Desktop/tradutor-offline.desktop
+```
+
+*(No gerenciador de arquivos do Ubuntu, clique com o botão direito no ícone e selecione **Permitir iniciar**, se solicitado.)*
+
 ---
 
 ## Interface Web Opcional (Via Terminal)
